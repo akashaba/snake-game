@@ -1,0 +1,18 @@
+.instructions {
+  margin-top: 25px;
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  text-align: left;
+  display: inline-block;
+  color: #555;
+}
+
+.instructions p {
+  margin: 8px 0;
+  font-size: 0.95em;
+}
+
+.instructions strong {
+  color: #667eea;
+}
